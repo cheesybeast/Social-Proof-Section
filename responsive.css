@@ -1,0 +1,188 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* colors */
+  --clr-dark-magenta: hsl(300, 43%, 22%);
+  --clr-soft-pink: hsl(333, 80%, 67%);
+
+  --clr-dark-grayish-magenta: hsl(303, 10%, 53%);
+  --clr-light-grayish-magenta: hsl(300, 24%, 96%);
+
+  --clr-background: hsl(0, 0%, 100%);
+
+  /* margin space */
+  --space-xs: 0.5rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: 2rem;
+  --space-xl: 5rem;
+  --space-xxl: 10rem;
+
+  /* padding */
+  --padding-xs: 0.5rem;
+  --padding-s: 1rem;
+  --padding-m: 1.5rem;
+  --padding-l: 2rem;
+}
+
+/* Responsive */
+
+@media (max-width: 1024px) {
+  /* main section */
+  section h1 {
+    font-size: 1.8rem;
+  }
+
+  section p {
+    font-size: 0.8rem;
+  }
+
+  .rating {
+    width: 80%;
+    padding: 0.5rem;
+  }
+
+  .report-guru {
+    margin-left: 2.5rem;
+  }
+
+  .best-tech {
+    margin-left: var(--space-xl);
+  }
+
+  .stars,
+  .rated {
+    font-size: 0.8rem;
+  }
+
+  /* testimonial section */
+
+  .cards {
+    padding: var(--padding-s);
+    max-width: 25rem;
+  }
+
+  .profile img {
+    width: 2.5rem;
+  }
+
+  .profile .names {
+    margin-left: var(--space-m);
+    font-size: 0.8rem;
+  }
+
+  .testimony p {
+    font-size: 0.8rem;
+  }
+
+  .testimony {
+    margin-top: var(--space-s);
+  }
+}
+
+@media (max-width: 882px) {
+  /* main-section */
+  .main-section {
+    flex-direction: column;
+  }
+
+  section {
+    max-width: 90%;
+    text-align: center;
+  }
+
+  .ratings {
+    margin-right: 0;
+  }
+
+  .rating {
+    flex-direction: column;
+    justify-content: center;
+    width: 50rem;
+  }
+
+  .report-guru {
+    margin-left: 1rem;
+  }
+
+  .best-tech {
+    margin-left: 1rem;
+  }
+
+  .rated {
+    margin-left: 0;
+    margin-top: var(--space-s);
+  }
+
+  /* testimonial section */
+
+  .testinomial-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-2,
+  .card-3 {
+    margin-top: var(--space-s);
+  }
+}
+
+@media (max-width: 558px) {
+  section h1 {
+    font-size: 1.5rem;
+  }
+
+  section p {
+    font-size: 0.7rem;
+  }
+
+  .stars,
+  .rated {
+    font-size: 0.7rem;
+  }
+
+  .rating {
+    width: 20rem;
+  }
+
+  /* testimonial section */
+  .cards {
+    max-width: 20rem;
+  }
+
+  .profile img {
+    width: 2.2rem;
+  }
+
+  .rated {
+    margin-top: var(--space-xs);
+  }
+
+  .profile .names {
+    margin-left: var(--space-m);
+    font-size: 0.7rem;
+  }
+
+  .testimony p {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .rating,
+  .cards {
+    width: 18rem;
+  }
+}
+@media (max-width: 375px) {
+  .rating,
+  .cards {
+    width: 16rem;
+  }
+}
